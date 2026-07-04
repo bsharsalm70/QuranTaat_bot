@@ -1,0 +1,3 @@
+#اعدادات البوت
+
+TOKEN = "8611589813:AAHr5CVABBrQTuWHocYiH-EuYp7Ga7w9Db4" 
